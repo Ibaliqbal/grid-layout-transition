@@ -1,3 +1,8 @@
+@font-face {
+  font-family: "ZT Nature";
+  src: url("../public/ZTNature-Regular.woff2") format("woff2");
+}
+
 *,
 *::after,
 *::before {
@@ -17,16 +22,20 @@ body {
   margin: 0;
   color: var(--color-text);
   background-color: var(--color-bg);
-  font-family: ui-monospace, monospace;
+  font-family: "ZT Nature", sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar {
+  display: none;
 }
 
 @media (scripting: enabled) {
   .loading {
     &::before,
     &::after {
-      content: '';
+      content: "";
       position: fixed;
       z-index: 10000;
     }
@@ -110,11 +119,11 @@ a {
   justify-items: start;
   grid-template-columns: auto auto auto 1fr;
   grid-template-areas:
-    'title title title title'
-    'back archive github ...'
-    'demos demos demos demos'
-    'tags tags tags tags'
-    'sponsor sponsor sponsor sponsor';
+    "title title title title"
+    "back archive github ..."
+    "demos demos demos demos"
+    "tags tags tags tags"
+    "sponsor sponsor sponsor sponsor";
 
   #cdawrap {
     justify-self: start;
@@ -171,8 +180,8 @@ a {
     grid-template-rows: auto auto;
     align-content: space-between;
     grid-template-areas:
-      'title back github archive demos'
-      'tags tags tags sponsor sponsor';
+      "title back github archive demos"
+      "tags tags tags sponsor sponsor";
 
     .frame__tags {
       align-self: end;
@@ -188,15 +197,9 @@ a {
 }
 
 .content {
-  padding: var(--page-padding);
+  padding: calc(var(--page-padding) * 2) var(--page-padding);
   display: flex;
   flex-direction: column;
-  width: 100vw;
-  position: relative;
-
-  @media screen and (min-width: 53em) {
-    min-height: 100vh;
-    justify-content: center;
-    align-items: center;
-  }
+  gap: 2.5rem;
+  min-height: 100vh;
 }

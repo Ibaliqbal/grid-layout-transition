@@ -1,13 +1,4 @@
-_How to use this template:_
-
-- Styles for the demo go in css/base.css
-- Add build instructions and credits to the README.md
-- For writing the tutorial, take a look at https://github.com/crnacura/CodropsTemplate/wiki/Writing-the-article
-- Delete this 'how to' intro in the final version and leave the following (fill in title/description, credits and social links of your likings, we'll do the rest):
-
----
-
-# Title of the demo
+# Grid Layout Transition using GSAP FLIP
 
 _A description of the demo goes here._
 
@@ -27,7 +18,7 @@ Run this demo on a [local server](https://developer.mozilla.org/en-US/docs/Learn
 
 ## Misc
 
-Follow _Author_: [Twitter](), [Instagram](), [GitHub]() ...
+Follow _Author_: , [Instagram](https://www.instagram.com/muthahhary_iqbal), [GitHub](https://github.com/Ibaliqbal), [Linkedin](https://www.linkedin.com/in/iqbal-muthahhary)
 
 Follow Codrops: [X](http://www.x.com/codrops), [Facebook](https://www.facebook.com/codrops), [Instagram](https://www.instagram.com/codropsss/), [LinkedIn](https://www.linkedin.com/company/codrops/), [GitHub](https://github.com/codrops)
 
