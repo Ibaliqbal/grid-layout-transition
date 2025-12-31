@@ -71,31 +71,45 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
+  // Loop through every grid item
   allGridItem.forEach((item) => {
+    // Grab the image element inside each grid item
     const image = item.querySelector(".image");
 
+    // Listen for click events on the image
     image.addEventListener("click", () => {
+      // Stop here if an animation is already running
       if (animated) return;
+
+      // Lock the animation state to prevent multiple clicks
       animated = true;
+
+      // Check if the clicked item is already expanded
       const isContainExpanded = item.classList.contains("expanded");
 
+      // Capture the current layout state of all grid items
       const state = Flip.getState(allGridItem);
 
       if (isContainExpanded) {
+        // If it's already expanded, collapse it
         item.classList.remove("expanded");
       } else {
+        // Otherwise, collapse any previously expanded item
         allGridItem.forEach((item) => {
           item.classList.remove("expanded");
         });
+
+        // Expand the clicked item
         item.classList.add("expanded");
       }
 
+      // Animate from the captured state to the new layout
       Flip.from(state, {
         absolute: true,
         duration: 0.657,
         ease: "power4.inOut",
         onComplete: () => {
-          animated = false;
+          animated = false; // Unlock interaction once the animation is done
         },
       });
     });

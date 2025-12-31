@@ -2,7 +2,7 @@
 
 _A description of the demo goes here._
 
-![Image Title](https://generative-placeholders.glitch.me/image?width=800&height=600")
+![Image Title](https://tympanus.net/codrops/wp-content/uploads/2025/12/Banner.png)
 
 [Article on Codrops](https://tympanus.net/codrops/?p=)
 
