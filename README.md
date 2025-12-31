@@ -1,6 +1,6 @@
 # Grid Layout Transition using GSAP FLIP
 
-_A description of the demo goes here._
+Interactive Grid Layout Design by [Iqbal Muthahhary](https://iqbalmuthahhary.vercel.app)
 
 ![Image Title](https://tympanus.net/codrops/wp-content/uploads/2025/12/Banner.png)
 
