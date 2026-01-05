@@ -1,6 +1,6 @@
 @font-face {
-  font-family: "ZT Nature";
-  src: url("../public/ZTNature-Regular.woff2") format("woff2");
+  font-family: 'ZT Nature';
+  src: url('../public/ZTNature-Regular.woff2') format('woff2');
 }
 
 *,
@@ -10,10 +10,10 @@
 }
 
 :root {
-  font-size: 12px;
-  --color-text: #fff;
-  --color-bg: #000;
-  --color-link: #fff;
+  font-size: 11px;
+  --color-text: #b0b0b0;
+  --color-bg: #191919;
+  --color-link: #9f9f9f;
   --color-link-hover: #fff;
   --page-padding: 1.5rem;
 }
@@ -22,9 +22,10 @@ body {
   margin: 0;
   color: var(--color-text);
   background-color: var(--color-bg);
-  font-family: "ZT Nature", sans-serif;
+  font-family: 'ZT Nature', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  text-transform: uppercase;
 }
 
 ::-webkit-scrollbar {
@@ -35,7 +36,7 @@ body {
   .loading {
     &::before,
     &::after {
-      content: "";
+      content: '';
       position: fixed;
       z-index: 10000;
     }
@@ -113,17 +114,17 @@ a {
   display: grid;
   z-index: 1000;
   position: relative;
+  align-items: center;
   grid-row-gap: 1rem;
   grid-column-gap: 2rem;
   pointer-events: none;
   justify-items: start;
   grid-template-columns: auto auto auto 1fr;
   grid-template-areas:
-    "title title title title"
-    "back archive github ..."
-    "demos demos demos demos"
-    "tags tags tags tags"
-    "sponsor sponsor sponsor sponsor";
+    'title title title title'
+    'back archive github ...'
+    'nav nav nav nav'
+    'sponsor sponsor sponsor sponsor';
 
   #cdawrap {
     justify-self: start;
@@ -155,13 +156,6 @@ a {
     grid-area: github;
   }
 
-  .frame__tags {
-    grid-area: tags;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
-  }
-
   .frame__demos {
     grid-area: demos;
     display: flex;
@@ -171,21 +165,12 @@ a {
 
   @media screen and (min-width: 53em) {
     padding: var(--page-padding);
-    height: 100%;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
     grid-template-columns: auto auto auto auto 1fr;
     grid-template-rows: auto auto;
     align-content: space-between;
     grid-template-areas:
-      "title back github archive demos"
-      "tags tags tags sponsor sponsor";
-
-    .frame__tags {
-      align-self: end;
-    }
+      'title back github archive nav'
+      'sponsor sponsor sponsor sponsor sponsor';
 
     .frame__demos,
     #cdawrap {
