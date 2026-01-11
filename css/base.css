@@ -12,7 +12,7 @@
 :root {
   font-size: 11px;
   --color-text: #b0b0b0;
-  --color-bg: #191919;
+  --color-bg: #0e0e0e;
   --color-link: #9f9f9f;
   --color-link-hover: #fff;
   --page-padding: 1.5rem;
@@ -123,6 +123,7 @@ a {
   grid-template-areas:
     'title title title title'
     'back archive github ...'
+    'demos demos demos ...'
     'nav nav nav nav'
     'sponsor sponsor sponsor sponsor';
 
@@ -163,6 +164,20 @@ a {
     gap: 1rem;
   }
 
+  .button {
+    border: 1px solid #4c4c4c;
+    padding: 0.5rem 1rem;
+    border-radius: 2em;
+  }
+
+  a.button:hover,
+  a.button:focus,
+  .button.selected {
+    border-color: #5c5c5c;
+    text-decoration: none;
+    color: #fff;
+  }
+
   @media screen and (min-width: 53em) {
     padding: var(--page-padding);
     grid-template-columns: auto auto auto auto 1fr;
@@ -170,13 +185,16 @@ a {
     align-content: space-between;
     grid-template-areas:
       'title back github archive nav'
+      'demos demos demos demos demos'
       'sponsor sponsor sponsor sponsor sponsor';
 
-    .frame__demos,
     #cdawrap {
       justify-self: end;
       text-align: right;
       max-width: 300px;
+      position: fixed;
+      bottom: var(--page-padding);
+      right: var(--page-padding);
     }
   }
 }
