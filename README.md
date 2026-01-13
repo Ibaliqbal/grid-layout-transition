@@ -2,7 +2,7 @@
 
 Interactive Grid Layout Design by [Iqbal Muthahhary](https://iqbalmuthahhary.vercel.app)
 
-![Image Title](https://tympanus.net/codrops/wp-content/uploads/2025/12/Banner.png)
+![Image Title](https://tympanus.net/codrops/wp-content/uploads/2026/01/Thumbnail.png)
 
 [Article on Codrops](https://tympanus.net/codrops/?p=)
 
